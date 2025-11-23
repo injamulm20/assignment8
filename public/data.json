@@ -1,0 +1,272 @@
+[
+  {
+    "image": "https://play-lh.googleusercontent.com/bYtqbOcTYOlgc6gqZ2rwb8lptHuwlNE75zYJu6Bn076-hTmvd96HH-6v7S0YUAAJXoJN",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms Inc.",
+    "id": 1,
+    "description": "WhatsApp Messenger is a globally renowned instant messaging application that enables users to send text messages, make voice and video calls, share documents, images, and videos, and create group chats with end-to-end encryption for secure communication. With its user-friendly interface and reliable performance, WhatsApp has become an essential tool for personal and professional communication worldwide, allowing seamless connectivity across different platforms and devices.",
+    "size": 68,
+    "reviews": 95000000,
+    "ratingAvg": 4.6,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "5 star", "count": 3000000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "2 star", "count": 12000000 },
+      { "name": "1 star", "count": 73000000 }
+    ]
+  },
+  {
+    "image": "https://tse1.mm.bing.net/th/id/OIP.z5HvbGr-BC9_vqShyxq6ZQHaFj?pid=Api&P=0&h=180",
+    "title": "Instagram",
+    "companyName": "Meta Platforms Inc.",
+    "id": 2,
+    "description": "Instagram is a premier social media platform focused on visual storytelling, allowing users to share photos, videos, and stories with creative filters and editing tools. It enables individuals and businesses to connect with a global audience, explore trending content, and engage through likes, comments, and direct messages. With features like Reels, IGTV, and Shopping, Instagram has evolved into a dynamic ecosystem for entertainment, inspiration, and e-commerce.",
+    "size": 72,
+    "reviews": 82000000,
+    "ratingAvg": 4.4,
+    "downloads": 4000000000,
+    "ratings": [
+      { "name": "5 star", "count": 4000000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "2 star", "count": 10000000 },
+      { "name": "1 star", "count": 58000000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/023/741/087/original/snapchat-logo-icon-social-media-icon-free-png.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 3,
+    "description": "Snapchat is a innovative multimedia messaging app renowned for its ephemeral content and augmented reality filters. Users can send disappearing photos and videos, create fun stories, and explore a wide array of interactive lenses and filters. The platform also features Discover, where users can access content from publishers and creators, making it a popular choice for younger audiences seeking authentic and engaging social interactions.",
+    "size": 60,
+    "reviews": 32000000,
+    "ratingAvg": 4.2,
+    "downloads": 1500000000,
+    "ratings": [
+      { "name": "5 star", "count": 1500000 },
+      { "name": "4 star", "count": 900000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "2 star", "count": 7000000 },
+      { "name": "1 star", "count": 19500000 }
+    ]
+  },
+  {
+    "image": "https://tse1.mm.bing.net/th/id/OIP.rw1Lz8FRlbGUQCgMWWQl_gHaEo?pid=Api&P=0&h=180",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "id": 4,
+    "description": "TikTok is a leading short-form video platform that has taken the world by storm with its endless stream of creative and entertaining content. Users can create, edit, and share videos set to music, participate in viral challenges, and discover trends from a global community. The app's powerful algorithm personalizes the feed to match user preferences, making it an addictive source of entertainment and a powerful tool for content creators and brands.",
+    "size": 85,
+    "reviews": 78000000,
+    "ratingAvg": 4.5,
+    "downloads": 3500000000,
+    "ratings": [
+      { "name": "5 star", "count": 3500000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "3 star", "count": 6500000 },
+      { "name": "2 star", "count": 13000000 },
+      { "name": "1 star", "count": 53000000 }
+    ]
+  },
+  {
+    "image": "https://static.vecteezy.com/system/resources/previews/016/716/458/original/spotify-icon-free-png.png",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 5,
+    "description": "Spotify is a comprehensive digital music streaming service that provides access to millions of songs, albums, podcasts, and playlists from artists all around the world. With personalized recommendations, curated playlists, and cross-platform compatibility, Spotify offers an unparalleled audio experience. Users can enjoy ad-supported free listening or upgrade to Premium for offline downloads, improved sound quality, and an uninterrupted listening experience.",
+    "size": 90,
+    "reviews": 69000000,
+    "ratingAvg": 4.7,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "5 star", "count": 2000000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "2 star", "count": 9000000 },
+      { "name": "1 star", "count": 54000000 }
+    ]
+  },
+  {
+    "image": "https://tse2.mm.bing.net/th/id/OIP.lbjyc_2B3Xv8rKC-6GgzRwHaEK?pid=Api&P=0&h=180",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 6,
+    "description": "YouTube is the world's largest video-sharing platform where users can watch, upload, share, and comment on a vast array of video content. From music videos and educational tutorials to vlogs and live streams, YouTube offers endless entertainment and learning opportunities. The platform supports creators through monetization options and provides viewers with personalized recommendations, making it an integral part of digital culture and media consumption.",
+    "size": 130,
+    "reviews": 112000000,
+    "ratingAvg": 4.5,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "5 star", "count": 4000000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "2 star", "count": 15000000 },
+      { "name": "1 star", "count": 84000000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Telegram_Messenger.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ LLC",
+    "id": 7,
+    "description": "Telegram is a cloud-based instant messaging service known for its emphasis on speed, security, and privacy. It offers end-to-end encrypted secret chats, self-destructing messages, and the ability to send large files up to 2GB. With features like channels, groups with up to 200,000 members, and customizable bots, Telegram serves as a versatile communication tool for both personal use and large-scale community engagement.",
+    "size": 55,
+    "reviews": 31000000,
+    "ratingAvg": 4.6,
+    "downloads": 1200000000,
+    "ratings": [
+      { "name": "5 star", "count": 800000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "2 star", "count": 6000000 },
+      { "name": "1 star", "count": 21500000 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/d0/b3/1c/d0b31c9dbe7efe12a92f3af7cf9bd32a.jpg",
+    "title": "X (Twitter)",
+    "companyName": "X Corp.",
+    "id": 8,
+    "description": "X, formerly known as Twitter, is a prominent microblogging and social networking service where users can post and interact with short messages known as 'tweets'. It serves as a real-time information network for breaking news, trending topics, and public conversations. With features like retweets, likes, and threads, X enables users to stay informed, express opinions, and engage with communities and public figures worldwide.",
+    "size": 64,
+    "reviews": 54000000,
+    "ratingAvg": 4.0,
+    "downloads": 2500000000,
+    "ratings": [
+      { "name": "5 star", "count": 5000000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "3 star", "count": 9000000 },
+      { "name": "2 star", "count": 12000000 },
+      { "name": "1 star", "count": 25000000 }
+    ]
+  },
+  {
+    "image": "https://www.inside-digital.de/img/google-maps-bekommt-neue-funktion.jpg",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 9,
+    "description": "Google Maps is an essential navigation and mapping service that provides detailed geographic information, turn-by-turn directions, real-time traffic updates, and street view imagery. It helps users explore new places, find local businesses, and plan routes for driving, walking, cycling, or public transportation. With integrated features like restaurant reviews, hotel bookings, and offline maps, Google Maps has become an indispensable tool for daily commuting and travel planning.",
+    "size": 140,
+    "reviews": 58000000,
+    "ratingAvg": 4.7,
+    "downloads": 10000000000,
+    "ratings":[ 
+      { "name": "5 star", "count": 2000000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "2 star", "count": 11000000 },
+      { "name": "1 star", "count": 71000000 }
+    ]
+  },
+  {
+    "image": "https://www.slashgear.com/img/gallery/5-amazon-features-that-will-change-the-way-you-shop-online/l-intro-1678234875.jpg",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 10,
+    "description": "Amazon Shopping is a comprehensive e-commerce application that brings the vast Amazon marketplace to mobile devices. Users can browse millions of products across categories like electronics, fashion, home goods, and groceries. The app offers personalized recommendations, secure payment options, fast delivery services, and easy returns. With features like Alexa integration, barcode scanning, and deal notifications, it provides a seamless and convenient shopping experience for customers worldwide.",
+    "size": 120,
+    "reviews": 77000000,
+    "ratingAvg": 4.5,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "5 star", "count": 4000000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "2 star", "count": 12000000 },
+      { "name": "1 star", "count": 55000000 }
+    ]
+  },
+  {
+    "image": "https://tse4.mm.bing.net/th/id/OIP.x6i-vgbemRhQG7sCem0yeAHaHa?pid=Api&P=0&h=180",
+    "title": "Paytm",
+    "companyName": "One97 Communications Ltd.",
+    "id": 11,
+    "description": "Paytm is India's leading digital payments and financial services platform that offers a wide range of utilities including mobile recharges, bill payments, money transfers, and ticket bookings. The app supports UPI payments, wallet services, and banking solutions, making it a one-stop destination for financial transactions. With additional features like insurance, mutual funds, and shopping offers, Paytm has revolutionized digital payments and financial inclusion across India.",
+    "size": 75,
+    "reviews": 21000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "5 star", "count": 900000 },
+      { "name": "4 star", "count": 600000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "1 star", "count": 14000000 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/q8hxnbpJCYfHipSOG_5tZe5jK_89T6QIsqrEklvGpMFKH8b98pDHJf2tPcn2bxEN96ON",
+    "title": "Flipkart",
+    "companyName": "Flipkart Internet Pvt Ltd.",
+    "id": 12,
+    "description": "Flipkart is one of India's largest e-commerce platforms offering an extensive selection of products including electronics, fashion, home appliances, and daily essentials. The app features exclusive deals, easy payment options, and reliable delivery services. With innovative features like product comparisons, customer reviews, and video demonstrations, Flipkart provides a comprehensive online shopping experience tailored to meet the diverse needs of Indian consumers.",
+    "size": 95,
+    "reviews": 25000000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "5 star", "count": 1000000 },
+      { "name": "4 star", "count": 700000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "1 star", "count": 16300000 }
+    ]
+  },
+  {
+    "image": "https://tse3.mm.bing.net/th/id/OIP._FGu_xbO9lfzeGethMuObgHaEK?pid=Api&P=0&h=180",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications Inc.",
+    "id": 13,
+    "description": "Zoom is a leading video conferencing platform that enables high-quality virtual meetings, webinars, and collaboration sessions for businesses, educational institutions, and individuals. With features like screen sharing, recording, virtual backgrounds, and breakout rooms, Zoom facilitates seamless remote communication and teamwork. The platform's reliability, ease of use, and cross-device compatibility have made it essential for remote work, online education, and social connectivity.",
+    "size": 110,
+    "reviews": 34000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "5 star", "count": 1200000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "2 star", "count": 6000000 },
+      { "name": "1 star", "count": 23500000 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/IwEHGY0XX8lSE4vO_yLWvCgDTWI_Kd7JX8I0xozYaTRm9MpKtlv8TJ9EqIcLf7HqpErA",
+    "title": "MX Player",
+    "companyName": "MX Media & Entertainment",
+    "id": 14,
+    "description": "MX Player is a versatile multimedia application that combines a powerful video player with a comprehensive streaming service. It supports a wide range of video formats and offers advanced playback controls. Beyond its player functionality, MX Player provides access to a vast library of web series, movies, and original content in multiple languages. With offline download capabilities and personalized recommendations, it serves as an all-in-one entertainment solution for millions of users.",
+    "size": 70,
+    "reviews": 18000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "5 star", "count": 500000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "2 star", "count": 3500000 },
+      { "name": "1 star", "count": 12700000 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/08/74/9e/08749e0d-3f23-97cf-d3f8-1dac3ff602cd/AppIcon.png/1200x630wa.png",
+    "title": "CapCut",
+    "companyName": "Bytedance Pte. Ltd.",
+    "id": 15,
+    "description": "CapCut is a comprehensive and user-friendly video editing application that empowers creators to produce professional-quality videos with ease. It offers a wide array of editing tools including trim, split, merge, reverse, and speed adjustment. The app features trendy effects, filters, stickers, and music library integration. With advanced capabilities like keyframe animation, chroma key, and auto-captions, CapCut has become the go-to video editing solution for social media content creators and video enthusiasts.",
+    "size": 105,
+    "reviews": 29000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "5 star", "count": 900000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "3 star", "count": 1800000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "1 star", "count": 21200000 }
+    ]
+  }
+]
